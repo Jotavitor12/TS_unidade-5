@@ -1,0 +1,19 @@
+{
+    "tests_by_mangled_function_name": {
+        "validar_voucher.x_validar_voucher": [
+            "tests/test_validar_voucher.py::test_valor_no_limite_inferior",
+            "tests/test_validar_voucher.py::test_valor_no_limite_superior",
+            "tests/test_validar_voucher.py::test_valor_entre_limites",
+            "tests/test_validar_voucher.py::test_valor_acima_limite",
+            "tests/test_validar_voucher.py::test_valor_abaixo_limite"
+        ]
+    },
+    "duration_by_test": {
+        "tests/test_validar_voucher.py::test_valor_abaixo_limite": 0.00025223000011465047,
+        "tests/test_validar_voucher.py::test_valor_no_limite_inferior": 0.00019381999982215348,
+        "tests/test_validar_voucher.py::test_valor_entre_limites": 0.00019106999980067485,
+        "tests/test_validar_voucher.py::test_valor_no_limite_superior": 0.00012440999989848933,
+        "tests/test_validar_voucher.py::test_valor_acima_limite": 0.00012100000003556488
+    },
+    "stats_time": 0.33870730000000004
+}
